@@ -14,9 +14,10 @@ The database contains three main tables:
 ### 1. Members
 Stores library member information:
 - INTERN ID- CITS8931
-- Member Name - Meghana d m
-- Email - meghanadm2006@gmail.com
-- no of weeks - 4 
+- FULL NAME - Meghana d m
+- NO OF WEEKS - 4
+- PROJECT NAME - LIBRARY MANAGEMENT DATABASE
+- PROJECT SCOPE -  
 
 ### 2. Books
 Stores book information:
@@ -95,10 +96,13 @@ The project includes queries to:
 - `library_management.sql` — Complete SQL database script
 - `README.md` — Project documentation
 
+## 🎯 Project scope
+
+The Library Management Database is designed to manage books, library members, and loan transactions efficiently. It supports storing and retrieving book information, tracking members and issued books, managing returns and overdue books, and generating useful reports using SQL queries.
+
 ## 🎯 Objective
 
 The objective of this project is to demonstrate practical SQL and database management concepts through a simple Library Management System.
-
 
 ## Output Screenshots
 
