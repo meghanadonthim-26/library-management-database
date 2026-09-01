@@ -98,3 +98,15 @@ The project includes queries to:
 ## 🎯 Objective
 
 The objective of this project is to demonstrate practical SQL and database management concepts through a simple Library Management System.
+
+
+## Output Screenshots
+
+### Output 1
+![Output 1](output1.jpeg)
+
+### Output 2
+![Output 2](output2.jpeg)
+
+### Output 3
+![Output 3](output3.jpeg)
