@@ -16,8 +16,7 @@ Stores library member information:
 - INTERN ID- CITS8931
 - FULL NAME - Meghana d m
 - NO OF WEEKS - 4
-- PROJECT NAME - LIBRARY MANAGEMENT DATABASE
-- PROJECT SCOPE -  
+- PROJECT NAME - LIBRARY MANAGEMENT DATABASE  
 
 ### 2. Books
 Stores book information:
