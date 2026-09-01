@@ -6,7 +6,7 @@ A SQL-based Library Management Database System for managing books, members, and 
 ## Internship Details
 
 - INTERN ID- CITS8931
-- FULL NAME - Meghana d m
+- INTERN NAME - Meghana d m
 - NO OF WEEKS - 4
 - PROJECT NAME - LIBRARY MANAGEMENT DATABASE  
 
