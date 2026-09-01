@@ -3,6 +3,13 @@
 
 A SQL-based Library Management Database System for managing books, members, and loans efficiently.
 
+## Internship Details
+
+- INTERN ID- CITS8931
+- FULL NAME - Meghana d m
+- NO OF WEEKS - 4
+- PROJECT NAME - LIBRARY MANAGEMENT DATABASE  
+
 ## 📌 Project Overview
 
 This project demonstrates how SQL can be used to manage a library database. It stores information about books and members and keeps track of book loans and returns.
@@ -12,11 +19,13 @@ This project demonstrates how SQL can be used to manage a library database. It s
 The database contains three main tables:
 
 ### 1. Members
+
 Stores library member information:
-- INTERN ID- CITS8931
-- FULL NAME - Meghana d m
-- NO OF WEEKS - 4
-- PROJECT NAME - LIBRARY MANAGEMENT DATABASE  
+-Member ID
+-Member Name
+-Email
+-Phone
+-Join Date
 
 ### 2. Books
 Stores book information:
